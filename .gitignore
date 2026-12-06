@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+data/*.db
+data/*.parquet
+artifacts/
+mlruns/
+mlartifacts/
+mlflow.db
+.env
